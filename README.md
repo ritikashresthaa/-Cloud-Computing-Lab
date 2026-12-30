@@ -1,2 +1,14 @@
-# -Cloud-Computing-Lab
-Cloud computing is the on-demand delivery of computing resources—like servers, storage, databases, networking, software, and AI tools—over the internet, usually priced pay-as-you-go so you don't have to buy and maintain physical hardware yourself.
+# Cloud Computing Lab
+
+## Introduction
+This repository contains files and practical activities
+related to cloud computing.
+
+## Purpose
+The purpose of this project is to understand cloud-based
+platforms and project management using GitHub.
+
+## Topics Covered
+- Cloud Computing
+- Cloud Storage
+- GitHub Repository Management
